@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Slicer scene files (often large)
+*.mrml
+*.mrb
+*.nrrd
+*.nii
+*.nii.gz
+
+# DICOM (patient data — never commit)
+*.dcm
+DICOM/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.log

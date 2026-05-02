@@ -1,0 +1,10 @@
+# This framework is designed to run inside the 3D Slicer Python
+# environment (https://www.slicer.org/), which already includes numpy
+# and vtk.
+#
+# No additional pip packages are required. The two dependencies below
+# are listed for reference only, in case any utility script is run
+# outside Slicer.
+
+numpy>=1.20
+# vtk is bundled with 3D Slicer; no separate install required.
